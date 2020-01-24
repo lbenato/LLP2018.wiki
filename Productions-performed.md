@@ -32,7 +32,7 @@ Productions:
 
 * /nfs/dust/cms/group/cms-llp/v2_pfXTag_puppi_calo
   * Run on miniAOD
-  * Performed with .....
+  * Performed with https://github.com/lbenato/LLP2018/commit/c2dbf60a7b4e022ad13f80ddec0dda4688ca36a7
   * Fixed gen weights
   * Included Imperial College tagger
   * Included PU jet ID

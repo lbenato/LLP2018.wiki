@@ -3,6 +3,7 @@ Productions:
 ***
 
 * /nfs/dust/cms/group/cms-llp/v0_pfXTag_calo
+  * Run on miniAOD
   * Performed with https://github.com/lbenato/LLP2018/commit/586c48c80637952e647860fa23af3cc0fddaea64
   * Fixed gen weights
   * Included Imperial College tagger
@@ -11,6 +12,7 @@ Productions:
 ***
 
 * /nfs/dust/cms/group/cms-llp/v1_gen_production_calo
+  * Run on miniAOD
   * Performed with https://github.com/lbenato/LLP2018/commit/eb587ea60bfbf0fcf1eace79479c83d0efdef840
   * Fixed gen weights
   * Included radius 2D
@@ -18,6 +20,7 @@ Productions:
 ***
 
 * /nfs/dust/cms/group/cms-llp/v1_pfXTag_NOT_puppi_calo
+  * Run on miniAOD
   * Performed with https://github.com/lbenato/LLP2018/commit/07b53eee29db5e7c3bf78dd653bff94f76664972
   * BUG: isPuppi wrongly set to False; hence, the production is actually performed with CHS
   * Fixed gen weights
@@ -28,6 +31,7 @@ Productions:
 ***
 
 * /nfs/dust/cms/group/cms-llp/v2_pfXTag_puppi_calo
+  * Run on miniAOD
   * Performed with .....
   * Fixed gen weights
   * Included Imperial College tagger

@@ -46,3 +46,4 @@ Productions:
   * Performed with https://github.com/lbenato/LLP2018/commit/930736cd55942c3a170d331fd049c6367be6b1af
   * Fixed all the variables according to Caltech
   * Included PFCandidates for graph net studies
+  * SUSY submitted without lepton veto; to be applied to the other backgrounds

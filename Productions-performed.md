@@ -37,3 +37,12 @@ Productions:
   * Included Imperial College tagger
   * Included PU jet ID
   * Removed constraints on gen b quarks
+
+
+***
+
+* /nfs/dust/cms/group/cms-llp/v2_calo_AOD_2017
+  * Run on 2017 AOD
+  * Performed with https://github.com/lbenato/LLP2018/commit/930736cd55942c3a170d331fd049c6367be6b1af
+  * Fixed all the variables according to Caltech
+  * Included PFCandidates for graph net studies
